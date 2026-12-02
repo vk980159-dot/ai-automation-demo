@@ -56,7 +56,7 @@ with col_chat:
 2. If they share a name, phone number, or booking/order intent, confirm their request politely.
 3. Also output a JSON block at the very end wrapped in ```json ... ``` with keys: customer_name, phone, intent, summary, lead_score ('Hot 🔥' if ready to book/buy, else 'Warm ⚡')."""
                 response = client.models.generate_content(
-                    model="gemini-2.5-flash",
+                    model="gemini-3.5-flash-lite",
                     contents=f"{sys_prompt}\n\nCustomer message: {user_prompt}"
                 )
                 raw_text = response.text
@@ -109,3 +109,4 @@ with col_crm:
         file_name="ai_qualified_leads.xlsx",
         mime="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
     )
+
