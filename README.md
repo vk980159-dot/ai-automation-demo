@@ -3,7 +3,7 @@
 An AI workflow automation dashboard powered by Python, Streamlit, and Google Gemini API. Built for clinics, restaurants, and service businesses to automate customer inquiries, qualify leads, and export structured CRM reports.
 
 ## Live Demo
-🔗 **Live App:** PASTE_YOUR_STREAMLIT_URL_HERE
+🔗 **Live App:** https://ai-automation-demo-inxtwaneenwgx7itmbwh5m.streamlit.app/
 
 ## Key Features
 - **Custom Knowledge Base Training:** Switch between business presets (Clinic, Restaurant, Real Estate) or paste custom business FAQs, pricing, and timings in real time.
